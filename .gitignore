@@ -1,0 +1,23 @@
+# Local copies of the original Colab notebooks
+/E-commerce Orders.ipynb
+/E-commerce Orders - Data Science Midterm.ipynb
+
+# Keep raw data, exports and credentials local
+*.csv
+*.parquet
+*.xlsx
+*.zip
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Python, Jupyter and macOS
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
